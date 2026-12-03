@@ -1,4 +1,10 @@
 
+
+## FAQ
+
+Q: Where can I find help?
+A: Check the [Issues](https://github.com/PaddlePaddle/PaddleOCR/issues) and [Discussions](https://github.com/PaddlePaddle/PaddleOCR/discussions) pages.
+
 <div align="center">
   <p>
       <img width="800" src="https://raw.githubusercontent.com/cuicheng01/PaddleX_doc_images/main/images/paddleocr/README/Banner.png" alt="Star-history">
