@@ -1,3 +1,5 @@
+[![Stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=social)](https://github.com/PaddlePaddle/PaddleOCR) [![License](https://img.shields.io/github/license/PaddlePaddle/PaddleOCR)](https://github.com/PaddlePaddle/PaddleOCR/blob/main/LICENSE)
+
 
 <div align="center">
   <p>
